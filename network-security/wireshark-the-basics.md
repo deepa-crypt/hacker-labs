@@ -91,4 +91,3 @@ Wireshark's three-pane architecture links high-level packet summaries directly t
 
 ## References
 - TryHackMe Room: *Wireshark: The Basics* (`https://tryhackme.com/room/wiresharkthebasics`)
-- Wireshark Official Documentation: *Packet Dissection*, *Expert Information*, & *Exporting Objects*
