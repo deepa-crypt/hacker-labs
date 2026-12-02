@@ -128,6 +128,3 @@ Network anomalies leave distinct behavioral footprints across protocol layers th
 - **Look for baseline deviations in tunneling:** Payload length thresholds (`data.len > 64` for ICMP, `dns.qry.name.len > 40` for DNS) rapidly isolate covert channels inside high-volume captures.
 - **Turn findings into containment rules:** Wireshark's `Tools -> Firewall ACL Rules` generator translates packet attributes directly into ready-to-apply firewall syntax (`ipfw`, `iptables`, Cisco IOS, etc.).
 
-## References
-- TryHackMe Room: *Wireshark: Traffic Analysis*
-- Wireshark Documentation: *TLS Decryption*, *Display Filter Reference*, & *Firewall ACL Rules*
