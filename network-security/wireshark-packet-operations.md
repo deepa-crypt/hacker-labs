@@ -97,4 +97,3 @@ Combining Wireshark's statistical aggregation views with targeted display filter
 
 ## References
 - TryHackMe Room: *Wireshark: Packet Operations*
-- Wireshark Documentation: *Display Filter Reference* & *Statistics Menu*
